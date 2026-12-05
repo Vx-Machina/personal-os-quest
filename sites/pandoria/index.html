@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pandoria: a free life-RPG</title>
+<meta name="description" content="Pandoria is a free life-RPG. Build a hero, turn your goals into quests and daily actions, earn XP and unlock cosmetics. Private by default, with no punishing streaks and no pay-to-progress.">
+<meta name="theme-color" content="#0b1030">
+<meta property="og:title" content="Pandoria: a free life-RPG">
+<meta property="og:description" content="Build a hero. Turn goals into quests. Level up your real life.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/press-start-2p-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="backdrop" aria-hidden="true"><canvas id="scene"></canvas></div>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20" class="pixelated">PANDORIA</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how">How it plays</a>
+      <a href="#zones">Zones</a>
+      <a href="#cosmetics">Cosmetics</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="panel hero-panel">
+        <span class="kicker">A free life-RPG</span>
+        <h1 id="hero-title">PANDORIA</h1>
+        <p class="lead">Build a hero. Turn your goals into quests and small daily actions. Earn XP, unlock cosmetics, and keep the shows, games and artists you love in one shared calendar.</p>
+        <p class="muted">Private by default. No punishing streaks. No pay-to-progress.</p>
+        <div class="actions">
+          <a class="btn" href="/app">Begin your journey <span aria-hidden="true">▶</span></a>
+          <a class="btn ghost" href="#zones">Explore the world</a>
+        </div>
+      </div>
+      <p class="scroll-hint" aria-hidden="true">Scroll to travel from day to night</p>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">How it plays</span>
+        <h2 id="how-title">Your life is the quest log</h2>
+        <p>We built Pandoria for steady, real progress. You pick what matters, and the game turns it into something you can see growing.</p>
+      </div>
+      <ol class="grid four steps">
+        <li class="card"><h3>Build your hero</h3><p>Create a character who grows with you. Your hero levels up as you make real progress.</p></li>
+        <li class="card"><h3>Goals become quests</h3><p>Write down a goal and turn it into quests and small daily actions you can actually do.</p></li>
+        <li class="card"><h3>Earn XP</h3><p>Every action you complete earns XP. Miss a day and you simply pick up where you left off.</p></li>
+        <li class="card"><h3>Unlock cosmetics</h3><p>Progress unlocks outfits, gear and decorations for your hero and your home base.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="follow" aria-labelledby="follow-title">
+    <div class="wrap">
+      <div class="grid two align-center">
+        <div class="panel">
+          <span class="kicker">Follow what you love</span>
+          <h2 id="follow-title">One calendar for everything you're into</h2>
+          <p>Follow the shows, games and artists you care about. New episodes, releases and drops appear in a shared calendar next to your quests, so the fun stuff and your goals live in one place.</p>
+        </div>
+        <div class="panel calendar" aria-label="Example calendar">
+          <p class="cal-title">THIS WEEK <span class="muted">(example)</span></p>
+          <ul class="cal">
+            <li><span class="cal-day">MON</span><span class="cal-dot q"></span>Morning walk quest</li>
+            <li><span class="cal-day">TUE</span><span class="cal-dot s"></span>New episode of a show you follow</li>
+            <li><span class="cal-day">WED</span><span class="cal-dot q"></span>Study session: 25 minutes</li>
+            <li><span class="cal-day">FRI</span><span class="cal-dot g"></span>A game you follow gets an update</li>
+            <li><span class="cal-day">SAT</span><span class="cal-dot a"></span>An artist you follow releases a new track</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="zones" aria-labelledby="zones-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">The world</span>
+        <h2 id="zones-title">Eight zones to explore</h2>
+        <p>Each part of your life has a home on the map. The zones are still being built and may change as we go.</p>
+      </div>
+      <div class="map-frame panel">
+        <div class="map">
+          <canvas id="zone-map" class="pixelated" role="img" aria-label="A pixel-art island map showing the eight zones of Pandoria, with The Hearth at the centre and paths leading to the other seven zones."></canvas>
+          <a class="pin z1" href="#zone-hearth"><span aria-hidden="true">1</span><span class="visually-hidden">The Hearth</span></a>
+          <a class="pin z2" href="#zone-academy"><span aria-hidden="true">2</span><span class="visually-hidden">The Academy</span></a>
+          <a class="pin z3" href="#zone-neon"><span aria-hidden="true">3</span><span class="visually-hidden">Neon District</span></a>
+          <a class="pin z4" href="#zone-observatory"><span aria-hidden="true">4</span><span class="visually-hidden">The Observatory</span></a>
+          <a class="pin z5" href="#zone-forge"><span aria-hidden="true">5</span><span class="visually-hidden">The Forge</span></a>
+          <a class="pin z6" href="#zone-market"><span aria-hidden="true">6</span><span class="visually-hidden">Eternal Market</span></a>
+          <a class="pin z7" href="#zone-tree"><span aria-hidden="true">7</span><span class="visually-hidden">The World Tree</span></a>
+          <a class="pin z8" href="#zone-vault"><span aria-hidden="true">8</span><span class="visually-hidden">The Vault</span></a>
+        </div>
+        <ol class="zones">
+          <li id="zone-hearth"><h3>The Hearth</h3><p>Your home hub: your hero, today's quests and how far you've come.</p></li>
+          <li id="zone-academy"><h3>The Academy</h3><p>Learning goals, skills and courses, broken into lessons you can finish.</p></li>
+          <li id="zone-neon"><h3>Neon District</h3><p>Fun and play: the shows, games and artists you follow.</p></li>
+          <li id="zone-observatory"><h3>The Observatory</h3><p>Look back and plan ahead with weekly and seasonal reviews.</p></li>
+          <li id="zone-forge"><h3>The Forge</h3><p>Habits and routines, built one repetition at a time.</p></li>
+          <li id="zone-market"><h3>Eternal Market</h3><p>Spend the gold you earn in play on cosmetics. Gold comes from play, not from your wallet.</p></li>
+          <li id="zone-tree"><h3>The World Tree</h3><p>See every area of your life together and grow them in balance.</p></li>
+          <li id="zone-vault"><h3>The Vault</h3><p>Your badges, trophies and keepsakes, kept private unless you choose to share them.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cosmetics" aria-labelledby="cosmetics-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">Cosmetics</span>
+        <h2 id="cosmetics-title">The rarity ladder</h2>
+        <p>Cosmetics are for fun and for showing off. They never make your hero stronger, and you earn them by playing.</p>
+      </div>
+      <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+        <symbol id="gem" viewBox="0 0 8 8">
+          <rect x="2" y="1" width="4" height="1" fill="currentColor"/>
+          <rect x="1" y="2" width="6" height="1" fill="currentColor"/>
+          <rect x="0" y="3" width="8" height="1" fill="currentColor"/>
+          <rect x="1" y="4" width="6" height="1" fill="currentColor"/>
+          <rect x="2" y="5" width="4" height="1" fill="currentColor"/>
+          <rect x="3" y="6" width="2" height="1" fill="currentColor"/>
+          <rect x="2" y="2" width="2" height="1" fill="#fff" opacity=".7"/>
+          <rect x="1" y="3" width="1" height="1" fill="#fff" opacity=".5"/>
+          <rect x="4" y="4" width="3" height="1" fill="#000" opacity=".3"/>
+          <rect x="4" y="5" width="2" height="1" fill="#000" opacity=".3"/>
+        </symbol>
+      </svg>
+      <ol class="rarity">
+        <li class="r-common"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Common</span></li>
+        <li class="r-uncommon"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Uncommon</span></li>
+        <li class="r-rare"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Rare</span></li>
+        <li class="r-epic"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Epic</span></li>
+        <li class="r-legendary"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Legendary</span></li>
+        <li class="r-mythic"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Mythic</span></li>
+        <li class="r-exotic"><svg class="gem" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><use href="#gem"/></svg><span>Exotic</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="principles" aria-labelledby="principles-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">Our promises</span>
+        <h2 id="principles-title">Fair by design</h2>
+      </div>
+      <div class="grid four">
+        <div class="card"><h3>Free</h3><p>Pandoria is free to play.</p></div>
+        <div class="card"><h3>Private by default</h3><p>Your goals, logs and reviews are yours. Nothing is shared unless you choose to share it.</p></div>
+        <div class="card"><h3>No punishing streaks</h3><p>Life happens. A missed day doesn't wipe out your progress or guilt-trip you.</p></div>
+        <div class="card"><h3>No pay-to-progress</h3><p>You level up by doing things, not by spending money.</p></div>
+      </div>
+      <div class="actions center">
+        <a class="btn" href="/app">Begin your journey <span aria-hidden="true">▶</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="panel contact-panel">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">Send us a message</h2>
+        <p>Questions, ideas or feedback? We'd love to hear them.</p>
+        <form class="form" action="#" method="post" data-todo="contact-endpoint">
+          <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-message">Message</label><textarea id="c-message" name="message" required></textarea></div>
+          <div><button class="btn" type="submit">Send message</button></div>
+          <p class="form-note"><strong>Coming soon:</strong> this form isn't connected yet, so it can't send messages today.</p>
+          <p data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 VM Studios · Part of the Fractal network</p>
+    <ul>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>Some visuals are AI-assisted.</p>
+  </div>
+</footer>
+
+<script src="assets/pixel.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
