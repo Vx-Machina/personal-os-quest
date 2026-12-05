@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palladium Nexus: Where Worlds Play</title>
+<meta name="description" content="Palladium Nexus is a hub for gaming, entertainment, esports and events. Where Worlds Play.">
+<meta name="theme-color" content="#0b0c14">
+<meta property="og:title" content="Palladium Nexus">
+<meta property="og:description" content="Where Worlds Play. Gaming, entertainment, esports and events.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/press-start-2p-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="backdrop" aria-hidden="true"><canvas id="scene"></canvas></div>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20" class="pixelated">PALLADIUM NEXUS</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#play">Play</a>
+      <a href="#watch">Watch</a>
+      <a href="#compete">Compete</a>
+      <a href="#events">Events</a>
+      <a href="#nugzville">Nugzville</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="panel hero-panel">
+        <span class="kicker">Gaming · Entertainment · Esports · Events</span>
+        <h1 id="hero-title"><span class="chrome">PALLADIUM</span> <span class="neon">NEXUS</span></h1>
+        <p class="tagline">Where Worlds Play</p>
+        <p class="lead">One hub for the games you play, the shows you watch, the competitions you enter and the events you won't want to miss.</p>
+        <div class="actions">
+          <a class="btn" href="#nugzville">Join the waitlist</a>
+          <a class="btn ghost" href="#events">Upcoming events</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Play, Watch and Compete">
+    <div class="wrap">
+      <div class="grid three pillars">
+        <article class="card pillar" id="play" aria-labelledby="play-title">
+          <span class="tag">01 · Play</span>
+          <h2 id="play-title">Play</h2>
+          <p>Find new games, team up with other players and jump into community game nights.</p>
+          <p class="soon">Coming soon</p>
+        </article>
+        <article class="card pillar" id="watch" aria-labelledby="watch-title">
+          <span class="tag">02 · Watch</span>
+          <h2 id="watch-title">Watch</h2>
+          <p>Streams, shows and highlights from the worlds we love, all gathered in one place.</p>
+          <p class="soon">Coming soon</p>
+        </article>
+        <article class="card pillar" id="compete" aria-labelledby="compete-title">
+          <span class="tag">03 · Compete</span>
+          <h2 id="compete-title">Compete</h2>
+          <p>Tournaments and ladders for every level, from first-timers to seasoned teams.</p>
+          <p class="soon">Coming soon</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">Events</span>
+        <h2 id="events-title">Upcoming events</h2>
+        <p>Our first events are being planned. Dates and details will appear here, and waitlist members will hear about them first.</p>
+      </div>
+      <ul class="grid three events">
+        <li class="card event">
+          <p class="event-date" aria-hidden="true"><span class="m">TBA</span><span class="d">??</span></p>
+          <div><span class="tag">Online</span><h3>Launch night</h3><p class="muted">Date and line-up to be announced.</p></div>
+        </li>
+        <li class="card event">
+          <p class="event-date" aria-hidden="true"><span class="m">TBA</span><span class="d">??</span></p>
+          <div><span class="tag">Tournament</span><h3>Community cup</h3><p class="muted">Game, format and date to be announced.</p></div>
+        </li>
+        <li class="card event">
+          <p class="event-date" aria-hidden="true"><span class="m">TBA</span><span class="d">??</span></p>
+          <div><span class="tag">Watch party</span><h3>Watch together</h3><p class="muted">Details to be announced.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="nugzville" aria-labelledby="nugzville-title">
+    <div class="wrap">
+      <div class="panel nugz">
+        <span class="kicker">Community</span>
+        <h2 id="nugzville-title">Nugzville</h2>
+        <p class="lead">Nugzville is our community home: a place to hang out, find teammates and help shape what we build next.</p>
+        <p>Join the waitlist to get in early.</p>
+        <form class="form" action="#" method="post" data-todo="waitlist-endpoint">
+          <div class="field"><label for="w-email">Email</label><input id="w-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="w-handle">Gamer tag <span class="opt">(optional)</span></label><input id="w-handle" name="handle" type="text" autocomplete="nickname"></div>
+          <div><button class="btn" type="submit">Join the waitlist</button></div>
+          <p class="form-note"><strong>Coming soon:</strong> the waitlist isn't open yet, so this form can't save your details today.</p>
+          <p data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="panel contact-panel">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">Talk to us</h2>
+        <p>Partnerships, events, press or just saying hi: send us a message.</p>
+        <form class="form" action="#" method="post" data-todo="contact-endpoint">
+          <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-message">Message</label><textarea id="c-message" name="message" required></textarea></div>
+          <div><button class="btn" type="submit">Send message</button></div>
+          <p class="form-note"><strong>Coming soon:</strong> this form isn't connected yet, so it can't send messages today.</p>
+          <p data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 VM Studios · Part of the Fractal network</p>
+    <ul>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>Some visuals are AI-assisted.</p>
+  </div>
+</footer>
+
+<script src="assets/pixel.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
