@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Emporium: used industrial robot parts and maker gear</title>
+<meta name="description" content="A curated shop for used industrial robot parts, motion-control components and maker gear. Secure checkout through marketplaces, shipped from France.">
+<meta name="theme-color" content="#1a0a0c">
+<meta property="og:title" content="The Emporium">
+<meta property="og:description" content="Curated used industrial robot parts, motion control and maker gear. Shipped from France.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/press-start-2p-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="backdrop" aria-hidden="true"><canvas id="scene"></canvas></div>
+
+<header class="site-header">
+  <div class="inner">
+    <a class="brand" href="./"><img src="favicon.svg" alt="" width="20" height="20" class="pixelated">THE EMPORIUM</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#featured">Featured</a>
+      <a href="#buying">Buying</a>
+      <a href="#sell">Sell to us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="panel hero-panel">
+        <span class="kicker">A market at the end of the forest path</span>
+        <h1 id="hero-title">THE EMPORIUM</h1>
+        <p class="lead">We hand-pick used industrial robot parts, motion-control components and maker gear, and list each one with clear photos and an honest description.</p>
+        <p class="muted">Pixel-art goods will join the shelves later.</p>
+        <div class="actions">
+          <a class="btn" href="#featured">Browse the stalls</a>
+          <a class="btn ghost" href="#sell">Sell to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="featured" aria-labelledby="featured-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">Featured</span>
+        <h2 id="featured-title">On the shelves soon</h2>
+        <p>These are placeholders showing the kinds of things we stock. Real listings, with photos and details, are coming.</p>
+      </div>
+      <ul class="grid three items">
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="servo" role="img" aria-label="Pixel-art illustration of a servo motor"></canvas>
+          <span class="tag">Placeholder</span>
+          <h3>Servo motors</h3>
+          <p>Industrial AC servo motors pulled from used equipment.</p>
+        </li>
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="arm" role="img" aria-label="Pixel-art illustration of a robot arm"></canvas>
+          <span class="tag">Placeholder</span>
+          <h3>Robot arm parts</h3>
+          <p>Joints, wrists, cables and other assemblies from industrial robot arms.</p>
+        </li>
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="board" role="img" aria-label="Pixel-art illustration of a motion-control circuit board"></canvas>
+          <span class="tag">Placeholder</span>
+          <h3>Drives &amp; controllers</h3>
+          <p>Servo drives, stepper drivers and motion-control boards.</p>
+        </li>
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="rail" role="img" aria-label="Pixel-art illustration of a linear rail with a carriage"></canvas>
+          <span class="tag">Placeholder</span>
+          <h3>Linear motion</h3>
+          <p>Rails, carriages, ball screws and actuators.</p>
+        </li>
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="gear" role="img" aria-label="Pixel-art illustration of a gear"></canvas>
+          <span class="tag">Placeholder</span>
+          <h3>Gearboxes &amp; reducers</h3>
+          <p>Planetary gearboxes, harmonic reducers and couplings.</p>
+        </li>
+        <li class="item card">
+          <canvas class="item-art pixelated" data-sprite="crate" role="img" aria-label="Pixel-art illustration of a wooden crate with a star"></canvas>
+          <span class="tag">Later</span>
+          <h3>Pixel-art goods</h3>
+          <p>Prints and other pixel-art goods, made in the same style as this site.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="buying" aria-labelledby="buying-title">
+    <div class="wrap">
+      <div class="section-head panel">
+        <span class="kicker">How buying works</span>
+        <h2 id="buying-title">Simple and secure</h2>
+      </div>
+      <ol class="grid three steps">
+        <li class="card"><h3>Find it here</h3><p>Browse the stalls. Every listing links to where you can buy it.</p></li>
+        <li class="card"><h3>Pay on a marketplace</h3><p>You pay through an established marketplace's secure checkout, so we never see your card details.</p></li>
+        <li class="card"><h3>We ship from France</h3><p>We pack every item carefully and ship it from France.</p></li>
+      </ol>
+      <div class="panel note">
+        <h3>About condition</h3>
+        <p>These are used parts. Each listing describes what we can see and what we know about the item, and the photos show it as it is. If a listing doesn't mention something, treat it as unknown, and ask us before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sell" aria-labelledby="sell-title">
+    <div class="wrap">
+      <div class="grid two">
+        <div class="panel">
+          <span class="kicker">Sell to us</span>
+          <h2 id="sell-title">Got surplus parts?</h2>
+          <p>We buy used industrial robot parts, motion-control components and maker gear, from single items to whole lots.</p>
+          <p>Send us a message with the make, model and quantity, and a few words about where the parts came from. We'll get back to you.</p>
+          <a class="btn" href="#contact">Tell us what you have</a>
+        </div>
+        <ul class="panel checklist" aria-label="What to include">
+          <li>Make and model, or part numbers</li>
+          <li>How many you have</li>
+          <li>Where they came from (decommissioned line, spares, project leftovers)</li>
+          <li>What you know about their condition</li>
+          <li>Photos, once our form can take them</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="panel contact-panel">
+        <span class="kicker">Contact</span>
+        <h2 id="contact-title">Send us a message</h2>
+        <p>Questions about an item, a sale or something else? Write to us here.</p>
+        <form class="form" action="#" method="post" data-todo="contact-endpoint">
+          <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="c-message">Message</label><textarea id="c-message" name="message" required></textarea></div>
+          <div><button class="btn" type="submit">Send message</button></div>
+          <p class="form-note"><strong>Coming soon:</strong> this form isn't connected yet, so it can't send messages today.</p>
+          <p data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 VM Studios · Part of the Fractal network</p>
+    <ul>
+      <li><a href="mentions-legales.html">Mentions légales</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <p>Some visuals are AI-assisted.</p>
+  </div>
+</footer>
+
+<script src="assets/pixel.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* The Emporium: autumn forest market */
+:root {
+  --accent: #f2a24a;
+  --accent-2: #ffd47c;
+  --on-accent: #1e0b06;
+  --line: #3a2220;
+  --line-2: #5c3428;
+  --panel: rgba(16, 8, 9, 0.88);
+}
+.backdrop { background: radial-gradient(ellipse at 50% 56%, #ffd47c, #cc662a 25%, #38131a 60%, #150810); }
+
+.items { list-style: none; margin: 0; padding: 0; }
+.item { display: flex; flex-direction: column; }
+.item-art {
+  width: 100%; aspect-ratio: 4 / 3; height: auto; margin-bottom: 1rem;
+  background: repeating-linear-gradient(90deg, #2a1410 0 8px, #2f1612 8px 16px);
+  border: 2px solid var(--line-2);
+}
+.item .tag { align-self: flex-start; }
+
+.note { margin-top: 1rem; border-left: 4px solid var(--accent-2); }
+.note h3 { color: var(--accent-2); }
+
+.checklist { list-style: none; margin: 0; }
+.checklist li { padding: .55rem 0 .55rem 1.8rem; position: relative; border-bottom: 1px solid var(--line); }
+.checklist li:last-child { border-bottom: 0; }
+.checklist li::before { content: ''; position: absolute; left: 0; top: 1rem; width: 10px; height: 10px; background: var(--accent); box-shadow: 2px 2px 0 #000; }
+
+.contact-panel { max-width: 44rem; }
