@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Pandoria · world prototype</title>
+<style>
+  :root { --bg:#0A0A0A; --graphite:#2B2D33; --graphite2:#1A1B1F; --violet:#7A4BFF; --cyan:#3FE6F2; --silver:#C9CED6; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--silver); overflow:hidden;
+    font-family: "Courier New", ui-monospace, monospace; -webkit-tap-highlight-color: transparent; }
+  canvas { display:block; width:100vw; height:100vh; height:100dvh; image-rendering:pixelated; image-rendering:crisp-edges; touch-action:none; }
+  #hud { position:fixed; top:8px; left:8px; right:8px; display:flex; justify-content:space-between; gap:8px; pointer-events:none; font-size:12px; }
+  .chip { background:rgba(10,10,10,.85); border:2px solid var(--violet); box-shadow:2px 2px 0 var(--graphite); padding:4px 8px; letter-spacing:1px; text-transform:uppercase; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .chip b { color:var(--cyan); }
+  #hint { position:fixed; bottom:8px; left:50%; transform:translateX(-50%); font-size:11px; opacity:.75; pointer-events:none; text-align:center; }
+  #panel { position:fixed; inset:0; display:none; align-items:center; justify-content:center; background:rgba(10,10,10,.6); padding:12px; }
+  #panel.open { display:flex; }
+  .win { width:100%; max-width:420px; background:var(--graphite2); border:3px solid var(--silver); outline:3px solid var(--bg);
+    box-shadow:0 0 0 6px var(--violet), 6px 6px 0 6px var(--bg); padding:14px; image-rendering:pixelated; }
+  .win h2 { margin:0 0 4px; font-size:18px; color:var(--cyan); text-transform:uppercase; letter-spacing:2px; text-shadow:2px 2px 0 var(--violet); }
+  .win .sub { font-size:11px; color:var(--violet); text-transform:uppercase; letter-spacing:1px; margin-bottom:10px; }
+  .win ul { list-style:none; padding:0; margin:0 0 12px; font-size:13px; }
+  .win li { padding:6px 8px; margin-bottom:4px; background:var(--graphite); border-left:4px solid var(--violet); }
+  .win li::before { content:"▸ "; color:var(--cyan); }
+  .win .note { font-size:11px; opacity:.6; margin-bottom:12px; }
+  .win button { font:inherit; font-size:13px; text-transform:uppercase; letter-spacing:1px; color:var(--bg); background:var(--cyan);
+    border:0; padding:8px 14px; box-shadow:inset -3px -3px 0 #1a93b5, 3px 3px 0 var(--violet); cursor:pointer; }
+  .win button:active { transform:translate(2px,2px); box-shadow:inset -3px -3px 0 #1a93b5; }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud"><span class="chip">PANDORIA</span><span class="chip" id="loc">Central Plaza</span></div>
+<div id="hint">WASD / arrows to walk · tap to move · enter a door</div>
+<div id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+  <div class="win">
+    <h2 id="ptitle"></h2>
+    <div class="sub" id="psub"></div>
+    <ul id="plist"></ul>
+    <div class="note">Placeholder · example data only · not wired to Personal OS yet</div>
+    <button id="pclose">Leave [Esc]</button>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
